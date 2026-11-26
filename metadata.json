@@ -1,0 +1,6 @@
+{
+  "name": "Hadith Sahih | صحيح الحديث",
+  "description": "An offline-first bilingual Progressive Web App for reading authentic Sahih Hadiths in Arabic with diacritics and clear English translations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
